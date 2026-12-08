@@ -38,7 +38,7 @@ TechZone/
 │
 ├── index.html
 │
-├── css/
+├── CSS/
 │   └── styles.css
 │
 ├── js/
